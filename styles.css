@@ -92,6 +92,7 @@ ul{
     width: 180px;
     border: 4px solid #3B82F6;
     border-radius: 10px;
+    margin-bottom: 5px;
 }
 
 .images{
@@ -148,4 +149,14 @@ ul{
     border: 2px solid white;
     padding: 10px 30px;
     border-radius: 5px;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1F2937;
+    color: white;
+    padding: 50px;
+    font-size: large;
 }
